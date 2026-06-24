@@ -26,7 +26,7 @@ export default function TabLayout() {
         tabBarActiveTintColor: Colors[colorScheme ?? 'light'].tint,
         headerShown: useClientOnlyValue(false, true),
         tabBarStyle: {
-        backgroundColor: colorScheme === 'dark' ? '#0a0a0a' : '#ffffff',
+        backgroundColor: colorScheme === 'dark' ? 'white' : '#ffffff',
         borderTopColor: colorScheme === 'dark' ? '#1a1a1a' : '#e5e5e5',
         borderTopWidth: 1,
         height: 60,

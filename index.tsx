@@ -40,7 +40,7 @@ const [isLoading, setIsLoading] = useState(true);
     {
     id: '2',
     title: 'Inception',
-    year: 2010,
+    year: 2014,
     rating: 8.8,
     genre: 'Sci-Fi',
     thumbnail: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC0J0IKeAxdnCKSdAUNTmHmuwdQGrLCcdXHM3TqrXK_jjhFSw0WiYa8dpb4YXufJ4dYTtbQw&s=10',
