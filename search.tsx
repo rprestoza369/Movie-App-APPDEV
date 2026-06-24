@@ -26,7 +26,7 @@ interface Movie {
 const MOVIES_DATA: Movie[] = [
     {
       id: '1',
-      title:  'The Dark Knight',
+      title:  'The Dark Knight Hey!',
       year: 2008,
       rating: 9.0,
       genre: 'Action',

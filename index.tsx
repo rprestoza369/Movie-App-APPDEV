@@ -39,7 +39,7 @@ const [isLoading, setIsLoading] = useState(true);
     },
     {
     id: '2',
-    title: 'Inception',
+    title: 'Inception Warewolf',
     year: 2014,
     rating: 8.8,
     genre: 'Sci-Fi',
